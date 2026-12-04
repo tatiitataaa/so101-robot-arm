@@ -225,3 +225,5 @@ data/
 outputs/
 *.mp4
 *.safetensors
+worker/logs/
+!worker/data/
