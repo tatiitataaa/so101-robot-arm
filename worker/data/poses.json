@@ -1,0 +1,690 @@
+{
+  "base": {
+    "from": "8 app-taught grabs",
+    "rms_deg": 2.43,
+    "sign": 1,
+    "x": 15.5,
+    "y": 34.0
+  },
+  "grabs": {
+    "right_21_4": {
+      "_original": {
+        "close": {
+          "elbow_flex": 11.65,
+          "gripper": 6.1,
+          "shoulder_lift": 33.93,
+          "shoulder_pan": 10.24,
+          "wrist_flex": -27.34,
+          "wrist_roll": -95.34
+        },
+        "lift": {
+          "elbow_flex": 8.4,
+          "gripper": 6.1,
+          "shoulder_lift": 17.05,
+          "shoulder_pan": 12.18,
+          "wrist_flex": -27.25,
+          "wrist_roll": -95.34
+        }
+      },
+      "_real": {
+        "close": {
+          "elbow_flex": 11.87,
+          "gripper": 22.84,
+          "shoulder_lift": 41.63,
+          "shoulder_pan": 10.37,
+          "wrist_flex": -27.34,
+          "wrist_roll": -95.16
+        },
+        "front": {
+          "elbow_flex": 75.43,
+          "gripper": 39.81,
+          "shoulder_lift": -21.41,
+          "shoulder_pan": 10.99,
+          "wrist_flex": -13.1,
+          "wrist_roll": -95.16
+        },
+        "grab": {
+          "elbow_flex": 10.99,
+          "gripper": 39.81,
+          "shoulder_lift": 41.8,
+          "shoulder_pan": 10.9,
+          "wrist_flex": -27.34,
+          "wrist_roll": -95.16
+        },
+        "lift": {
+          "elbow_flex": 11.96,
+          "gripper": 22.84,
+          "shoulder_lift": 25.8,
+          "shoulder_pan": 11.43,
+          "wrist_flex": -27.25,
+          "wrist_roll": -95.16
+        },
+        "top": {
+          "elbow_flex": 43.43,
+          "gripper": 2.66,
+          "shoulder_lift": -32.48,
+          "shoulder_pan": 20.13,
+          "wrist_flex": 14.68,
+          "wrist_roll": -95.16
+        }
+      },
+      "close": {
+        "elbow_flex": 11.65,
+        "gripper": 14.8,
+        "shoulder_lift": 33.93,
+        "shoulder_pan": 10.24,
+        "wrist_flex": -27.34,
+        "wrist_roll": -95.34
+      },
+      "fixes": "close/lift gripper 6.1 -> 14.8 (contact 22.84 - 8, same squeeze as the other grabs); jar_cm added (not entered at teach time)",
+      "front": {
+        "elbow_flex": 74.77,
+        "gripper": 40.53,
+        "shoulder_lift": -21.98,
+        "shoulder_pan": 11.82,
+        "wrist_flex": -14.24,
+        "wrist_roll": -95.34
+      },
+      "grab": {
+        "elbow_flex": 9.27,
+        "gripper": 40.53,
+        "shoulder_lift": 37.01,
+        "shoulder_pan": 11.82,
+        "wrist_flex": -27.52,
+        "wrist_roll": -95.25
+      },
+      "jar_cm": {
+        "from": "app camera, jar locked after the missed sideways pick",
+        "x": 21.0,
+        "y": 4.1
+      },
+      "lift": {
+        "elbow_flex": 8.4,
+        "gripper": 14.8,
+        "shoulder_lift": 17.05,
+        "shoulder_pan": 12.18,
+        "wrist_flex": -27.25,
+        "wrist_roll": -95.34
+      },
+      "taught_at": "2026-12-03 21:21",
+      "top": {
+        "elbow_flex": 41.89,
+        "gripper": 0.25,
+        "shoulder_lift": -35.34,
+        "shoulder_pan": 20.7,
+        "wrist_flex": 13.54,
+        "wrist_roll": -95.25
+      }
+    },
+    "spot1": {
+      "close": {
+        "elbow_flex": -2.5494505494505493,
+        "gripper": 14.70306258322237,
+        "shoulder_lift": 64.74725274725274,
+        "shoulder_pan": -10.725274725274724,
+        "wrist_flex": -60.747252747252745,
+        "wrist_roll": 88.92307692307692
+      },
+      "front": {
+        "elbow_flex": 2.5494505494505493,
+        "gripper": 34.953395472703065,
+        "shoulder_lift": 61.67032967032967,
+        "shoulder_pan": -10.54945054945055,
+        "wrist_flex": -62.32967032967033,
+        "wrist_roll": 88.92307692307692
+      },
+      "grab": {
+        "elbow_flex": -2.5494505494505493,
+        "gripper": 34.953395472703065,
+        "shoulder_lift": 64.74725274725274,
+        "shoulder_pan": -10.725274725274724,
+        "wrist_flex": -60.747252747252745,
+        "wrist_roll": 88.92307692307692
+      },
+      "jar_cm": {
+        "from": "app spot 1 (camera, 2026-11-25 grab)",
+        "x": 5,
+        "y": 1.8
+      },
+      "lift": {
+        "elbow_flex": 17.934065934065934,
+        "gripper": 14.70306258322237,
+        "shoulder_lift": 25.626373626373628,
+        "shoulder_pan": -9.846153846153847,
+        "wrist_flex": -51.16483516483517,
+        "wrist_roll": 88.92307692307692
+      },
+      "source": {
+        "app_id": "dbed0247-e737-4ce6-85cc-456b9798128b",
+        "app_try": "miss",
+        "from": "web app export",
+        "imported_at": "2026-12-03 21:52",
+        "jar_cm": {
+          "x": 5,
+          "y": 1.8
+        },
+        "spot": 1,
+        "top": "borrowed: spot5 top turned -14.7\u00b0, wrist roll = this grab's front roll"
+      },
+      "top": {
+        "elbow_flex": 79.56043956043956,
+        "gripper": 39.61384820239681,
+        "shoulder_lift": -52.0,
+        "shoulder_pan": -12.91089075816108,
+        "wrist_flex": -11.516483516483516,
+        "wrist_roll": 88.92307692307692
+      }
+    },
+    "spot2": {
+      "_real": {
+        "close": {
+          "elbow_flex": 5.54,
+          "gripper": 22.97,
+          "shoulder_lift": 46.99,
+          "shoulder_pan": -1.49,
+          "wrist_flex": -26.81,
+          "wrist_roll": -94.29
+        },
+        "front": {
+          "elbow_flex": 71.56,
+          "gripper": 48.4,
+          "shoulder_lift": -6.11,
+          "shoulder_pan": -8.62,
+          "wrist_flex": -33.05,
+          "wrist_roll": -94.29
+        },
+        "grab": {
+          "elbow_flex": 10.81,
+          "gripper": 48.4,
+          "shoulder_lift": 43.12,
+          "shoulder_pan": -5.1,
+          "wrist_flex": -26.73,
+          "wrist_roll": -94.29
+        },
+        "lift": {
+          "elbow_flex": 5.71,
+          "gripper": 22.97,
+          "shoulder_lift": 23.16,
+          "shoulder_pan": 1.05,
+          "wrist_flex": -15.12,
+          "wrist_roll": -94.29
+        },
+        "top": {
+          "elbow_flex": 38.95,
+          "gripper": 2.6,
+          "shoulder_lift": -31.08,
+          "shoulder_pan": -1.41,
+          "wrist_flex": 17.76,
+          "wrist_roll": -98.51
+        }
+      },
+      "close": {
+        "elbow_flex": 2.15,
+        "gripper": 14.25,
+        "shoulder_lift": 45.36,
+        "shoulder_pan": -0.57,
+        "wrist_flex": -28.31,
+        "wrist_roll": -93.76
+      },
+      "front": {
+        "elbow_flex": 70.99,
+        "gripper": 49.18,
+        "shoulder_lift": -6.68,
+        "shoulder_pan": -8.04,
+        "wrist_flex": -33.49,
+        "wrist_roll": -93.67
+      },
+      "grab": {
+        "elbow_flex": 7.34,
+        "gripper": 49.18,
+        "shoulder_lift": 41.58,
+        "shoulder_pan": -4.35,
+        "wrist_flex": -28.57,
+        "wrist_roll": -93.76
+      },
+      "jar_cm": {
+        "from": "app spot 2 (camera, 2026-11-25)",
+        "x": 13.4,
+        "y": 0.6
+      },
+      "lift": {
+        "elbow_flex": 4.62,
+        "gripper": 14.25,
+        "shoulder_lift": 15.38,
+        "shoulder_pan": 0.84,
+        "wrist_flex": -15.03,
+        "wrist_roll": -93.76
+      },
+      "taught_at": "2026-12-03 20:26",
+      "top": {
+        "elbow_flex": 35.82,
+        "gripper": 0.25,
+        "shoulder_lift": -31.38,
+        "shoulder_pan": -0.92,
+        "wrist_flex": 16.79,
+        "wrist_roll": -97.8
+      }
+    },
+    "spot3": {
+      "close": {
+        "elbow_flex": -9.31868131868132,
+        "gripper": 14.969374167776298,
+        "shoulder_lift": 63.78021978021978,
+        "shoulder_pan": 16.967032967032967,
+        "wrist_flex": -50.37362637362637,
+        "wrist_roll": 87.95604395604396
+      },
+      "front": {
+        "elbow_flex": -9.31868131868132,
+        "gripper": 50.3994673768309,
+        "shoulder_lift": 63.78021978021978,
+        "shoulder_pan": 17.054945054945055,
+        "wrist_flex": -50.37362637362637,
+        "wrist_roll": 87.95604395604396
+      },
+      "grab": {
+        "elbow_flex": -9.31868131868132,
+        "gripper": 50.3994673768309,
+        "shoulder_lift": 63.78021978021978,
+        "shoulder_pan": 16.967032967032967,
+        "wrist_flex": -50.37362637362637,
+        "wrist_roll": 87.95604395604396
+      },
+      "jar_cm": {
+        "from": "app spot 3 (camera, 2026-11-25 grab)",
+        "x": 21.7,
+        "y": 0.4
+      },
+      "lift": {
+        "elbow_flex": -7.208791208791209,
+        "gripper": 14.969374167776298,
+        "shoulder_lift": 23.86813186813187,
+        "shoulder_pan": 18.725274725274726,
+        "wrist_flex": -14.76923076923077,
+        "wrist_roll": 87.95604395604396
+      },
+      "source": {
+        "app_id": "4102184c-f167-41ad-b28d-670207b83c13",
+        "app_try": "ok",
+        "from": "web app export",
+        "imported_at": "2026-12-03 22:15",
+        "jar_cm": {
+          "x": 21.7,
+          "y": 0.4
+        },
+        "spot": 3,
+        "top": "borrowed: spot5 top turned +13.8\u00b0, wrist roll = this grab's front roll"
+      },
+      "top": {
+        "elbow_flex": 79.56043956043956,
+        "gripper": 39.61384820239681,
+        "shoulder_lift": -52.0,
+        "shoulder_pan": 15.604416255791598,
+        "wrist_flex": -11.516483516483516,
+        "wrist_roll": 87.95604395604396
+      }
+    },
+    "spot5": {
+      "close": {
+        "elbow_flex": 44.92307692307692,
+        "gripper": 16.500665778961384,
+        "shoulder_lift": 18.76923076923077,
+        "shoulder_pan": 4.571428571428571,
+        "wrist_flex": -34.9010989010989,
+        "wrist_roll": 94.1978021978022
+      },
+      "front": {
+        "elbow_flex": 85.62637362637362,
+        "gripper": 42.80958721704394,
+        "shoulder_lift": -25.186813186813186,
+        "shoulder_pan": 4.65934065934066,
+        "wrist_flex": -25.75824175824176,
+        "wrist_roll": 90.85714285714286
+      },
+      "grab": {
+        "elbow_flex": 44.92307692307692,
+        "gripper": 42.80958721704394,
+        "shoulder_lift": 18.76923076923077,
+        "shoulder_pan": 4.571428571428571,
+        "wrist_flex": -34.9010989010989,
+        "wrist_roll": 94.1978021978022
+      },
+      "jar_cm": {
+        "from": "app spot 5 (camera, 2026-12-01)",
+        "x": 13.9,
+        "y": 7.0
+      },
+      "lift": {
+        "elbow_flex": 50.54945054945055,
+        "gripper": 16.500665778961384,
+        "shoulder_lift": -5.582417582417582,
+        "shoulder_pan": 4.043956043956044,
+        "wrist_flex": -23.47252747252747,
+        "wrist_roll": 95.07692307692308
+      },
+      "source": {
+        "app_id": "1f68f4db-1cfe-4aba-b149-8f5b7593dfc5",
+        "app_try": null,
+        "from": "web app export",
+        "imported_at": "2026-12-03 19:53",
+        "jar_cm": {
+          "x": 13.9,
+          "y": 7
+        },
+        "spot": 5
+      },
+      "top": {
+        "elbow_flex": 79.56043956043956,
+        "gripper": 39.61384820239681,
+        "shoulder_lift": -52.0,
+        "shoulder_pan": 1.7582417582417582,
+        "wrist_flex": -11.516483516483516,
+        "wrist_roll": 89.01098901098901
+      }
+    },
+    "spot6": {
+      "close": {
+        "elbow_flex": 23.912087912087912,
+        "gripper": 15.035952063914781,
+        "shoulder_lift": 54.10989010989011,
+        "shoulder_pan": 19.516483516483518,
+        "wrist_flex": -73.31868131868131,
+        "wrist_roll": 95.34065934065934
+      },
+      "front": {
+        "elbow_flex": 24.703296703296704,
+        "gripper": 48.402130492676434,
+        "shoulder_lift": 54.10989010989011,
+        "shoulder_pan": 19.692307692307693,
+        "wrist_flex": -74.02197802197803,
+        "wrist_roll": 87.95604395604396
+      },
+      "grab": {
+        "elbow_flex": 23.912087912087912,
+        "gripper": 48.402130492676434,
+        "shoulder_lift": 54.10989010989011,
+        "shoulder_pan": 19.516483516483518,
+        "wrist_flex": -73.31868131868131,
+        "wrist_roll": 95.34065934065934
+      },
+      "jar_cm": {
+        "from": "app spot 6 (camera, 2026-11-25 grab)",
+        "x": 22.9,
+        "y": 6.5
+      },
+      "lift": {
+        "elbow_flex": 25.054945054945055,
+        "gripper": 15.035952063914781,
+        "shoulder_lift": 22.9010989010989,
+        "shoulder_pan": 20.395604395604394,
+        "wrist_flex": -44.83516483516483,
+        "wrist_roll": 83.91208791208791
+      },
+      "source": {
+        "app_id": "8e3c97cc-9c83-4c8d-827b-69614abf3c36",
+        "app_try": "miss",
+        "from": "web app export",
+        "imported_at": "2026-12-03 22:15",
+        "jar_cm": {
+          "x": 22.9,
+          "y": 6.5
+        },
+        "spot": 6,
+        "top": "borrowed: spot5 top turned +18.5\u00b0, wrist roll = this grab's front roll"
+      },
+      "top": {
+        "elbow_flex": 79.56043956043956,
+        "gripper": 39.61384820239681,
+        "shoulder_lift": -52.0,
+        "shoulder_pan": 20.210597274516722,
+        "wrist_flex": -11.516483516483516,
+        "wrist_roll": 87.95604395604396
+      }
+    },
+    "spot7": {
+      "close": {
+        "elbow_flex": 62.417582417582416,
+        "gripper": 15.10252996005326,
+        "shoulder_lift": 29.67032967032967,
+        "shoulder_pan": -24.0,
+        "wrist_flex": -75.16483516483517,
+        "wrist_roll": -81.62637362637362
+      },
+      "front": {
+        "elbow_flex": 62.505494505494504,
+        "gripper": 54.72703062583223,
+        "shoulder_lift": 29.67032967032967,
+        "shoulder_pan": -23.912087912087912,
+        "wrist_flex": -75.16483516483517,
+        "wrist_roll": -81.62637362637362
+      },
+      "grab": {
+        "elbow_flex": 62.417582417582416,
+        "gripper": 54.72703062583223,
+        "shoulder_lift": 29.67032967032967,
+        "shoulder_pan": -24.0,
+        "wrist_flex": -75.16483516483517,
+        "wrist_roll": -81.62637362637362
+      },
+      "jar_cm": {
+        "from": "app spot 7 (camera, 2026-11-25 grab)",
+        "x": 5.7,
+        "y": 13.4
+      },
+      "lift": {
+        "elbow_flex": 60.92307692307692,
+        "gripper": 15.10252996005326,
+        "shoulder_lift": 6.989010989010989,
+        "shoulder_pan": -24.0,
+        "wrist_flex": -78.32967032967034,
+        "wrist_roll": -81.8021978021978
+      },
+      "source": {
+        "app_id": "86e03a90-ca58-49cc-b3fd-a04676dc2325",
+        "app_try": "miss",
+        "from": "web app export",
+        "imported_at": "2026-12-03 21:52",
+        "jar_cm": {
+          "x": 5.7,
+          "y": 13.4
+        },
+        "spot": 7,
+        "top": "borrowed: spot5 top turned -22.1\u00b0, wrist roll = this grab's front roll"
+      },
+      "top": {
+        "elbow_flex": 79.56043956043956,
+        "gripper": 39.61384820239681,
+        "shoulder_lift": -52.0,
+        "shoulder_pan": -20.29216728496447,
+        "wrist_flex": -11.516483516483516,
+        "wrist_roll": -81.62637362637362
+      }
+    },
+    "spot8": {
+      "_original": {
+        "close": {
+          "elbow_flex": 71.52,
+          "gripper": 23.23,
+          "shoulder_lift": 4.4,
+          "shoulder_pan": -4.35,
+          "wrist_flex": -52.48,
+          "wrist_roll": -92.09
+        },
+        "grab": {
+          "elbow_flex": 71.52,
+          "gripper": 58.24,
+          "shoulder_lift": 4.4,
+          "shoulder_pan": -5.41,
+          "wrist_flex": -52.48,
+          "wrist_roll": -70.64
+        },
+        "lift": {
+          "elbow_flex": 76.97,
+          "gripper": 23.23,
+          "shoulder_lift": -28.75,
+          "shoulder_pan": -3.74,
+          "wrist_flex": -47.3,
+          "wrist_roll": -92.09
+        }
+      },
+      "_real": {
+        "close": {
+          "elbow_flex": 71.65,
+          "gripper": 24.9,
+          "shoulder_lift": 7.69,
+          "shoulder_pan": -4.4,
+          "wrist_flex": -51.69,
+          "wrist_roll": -91.56
+        },
+        "front": {
+          "elbow_flex": 90.55,
+          "gripper": 57.46,
+          "shoulder_lift": -49.8,
+          "shoulder_pan": -9.05,
+          "wrist_flex": 5.89,
+          "wrist_roll": -92.18
+        },
+        "grab": {
+          "elbow_flex": 71.65,
+          "gripper": 57.46,
+          "shoulder_lift": 7.78,
+          "shoulder_pan": -5.63,
+          "wrist_flex": -51.69,
+          "wrist_roll": -71.34
+        },
+        "lift": {
+          "elbow_flex": 77.36,
+          "gripper": 24.9,
+          "shoulder_lift": -24.84,
+          "shoulder_pan": -3.43,
+          "wrist_flex": -47.56,
+          "wrist_roll": -91.82
+        },
+        "top": {
+          "elbow_flex": 51.52,
+          "gripper": 4.19,
+          "shoulder_lift": -85.67,
+          "shoulder_pan": 2.9,
+          "wrist_flex": 70.59,
+          "wrist_roll": -94.46
+        }
+      },
+      "close": {
+        "elbow_flex": 71.52,
+        "gripper": 16.9,
+        "shoulder_lift": 4.4,
+        "shoulder_pan": -4.35,
+        "wrist_flex": -52.48,
+        "wrist_roll": -92.09
+      },
+      "fixes": "close/lift gripper set 8 pts past contact (taught squeeze was 1.7); grab roll levelled (taught -70.6)",
+      "front": {
+        "elbow_flex": 89.89,
+        "gripper": 58.15,
+        "shoulder_lift": -49.67,
+        "shoulder_pan": -9.01,
+        "wrist_flex": 4.84,
+        "wrist_roll": -91.56
+      },
+      "grab": {
+        "elbow_flex": 71.52,
+        "gripper": 58.24,
+        "shoulder_lift": 4.4,
+        "shoulder_pan": -5.41,
+        "wrist_flex": -52.48,
+        "wrist_roll": -91.8
+      },
+      "jar_cm": {
+        "from": "app spot 8 (camera, 2026-11-25)",
+        "x": 13.7,
+        "y": 13.6
+      },
+      "lift": {
+        "elbow_flex": 76.97,
+        "gripper": 16.9,
+        "shoulder_lift": -28.75,
+        "shoulder_pan": -3.74,
+        "wrist_flex": -47.3,
+        "wrist_roll": -92.09
+      },
+      "taught_at": "2026-12-03 20:37",
+      "top": {
+        "elbow_flex": 47.87,
+        "gripper": 2.8,
+        "shoulder_lift": -85.45,
+        "shoulder_pan": 3.21,
+        "wrist_flex": 69.54,
+        "wrist_roll": -95.34
+      }
+    },
+    "spot9": {
+      "close": {
+        "elbow_flex": 66.81318681318682,
+        "gripper": 15.169107856191744,
+        "shoulder_lift": 30.373626373626372,
+        "shoulder_pan": 24.087912087912088,
+        "wrist_flex": -80.17582417582418,
+        "wrist_roll": 89.8021978021978
+      },
+      "front": {
+        "elbow_flex": 64.43956043956044,
+        "gripper": 44.0745672436751,
+        "shoulder_lift": 30.373626373626372,
+        "shoulder_pan": 24.87912087912088,
+        "wrist_flex": -80.0,
+        "wrist_roll": 89.89010989010988
+      },
+      "grab": {
+        "elbow_flex": 66.81318681318682,
+        "gripper": 44.0745672436751,
+        "shoulder_lift": 30.373626373626372,
+        "shoulder_pan": 24.087912087912088,
+        "wrist_flex": -80.17582417582418,
+        "wrist_roll": 89.8021978021978
+      },
+      "jar_cm": {
+        "from": "app spot 9 (camera, 2026-11-25 grab)",
+        "x": 22.8,
+        "y": 14
+      },
+      "lift": {
+        "elbow_flex": 70.5934065934066,
+        "gripper": 15.169107856191744,
+        "shoulder_lift": -10.153846153846153,
+        "shoulder_pan": 21.274725274725274,
+        "wrist_flex": -55.120879120879124,
+        "wrist_roll": 85.31868131868131
+      },
+      "source": {
+        "app_id": "9f56d440-fa5a-437f-8744-6966efed5f56",
+        "app_try": "ok",
+        "from": "web app export",
+        "imported_at": "2026-12-03 21:52",
+        "jar_cm": {
+          "x": 22.8,
+          "y": 14
+        },
+        "spot": 9,
+        "top": "borrowed: spot5 top turned +23.4\u00b0, wrist roll = this grab's front roll"
+      },
+      "top": {
+        "elbow_flex": 79.56043956043956,
+        "gripper": 39.61384820239681,
+        "shoulder_lift": -52.0,
+        "shoulder_pan": 25.20166332413664,
+        "wrist_flex": -11.516483516483516,
+        "wrist_roll": 89.89010989010988
+      }
+    }
+  },
+  "poses": {
+    "rest": {
+      "elbow_flex": 95.73626373626374,
+      "gripper": 4.993342210386151,
+      "shoulder_lift": -109.4065934065934,
+      "shoulder_pan": -2.4615384615384617,
+      "wrist_flex": 59.78021978021978,
+      "wrist_roll": 10.32967032967033
+    }
+  }
+}
