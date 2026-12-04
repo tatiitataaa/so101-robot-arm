@@ -24,13 +24,13 @@ def arm_of(p: dict) -> dict:
     return {j: p[j] for j in ARM}
 
 
-def plan(grab: dict, poses: dict, put_back: bool = True) -> list[tuple[str, dict, float]]:
-    """[(label, target, speed)]: targets are arm joints and/or gripper; joints left out keep their goal."""
+def pick_steps(grab: dict, poses: dict) -> list[tuple[str, dict, float]]:
+    """rest → top → open → front → grab → close → lift → top: ends holding the jar high above its spot."""
     open_pct, grab_pct, held_pct = grab["front"][GRIPPER], grab["grab"][GRIPPER], grab["close"][GRIPPER]
     steps: list[tuple[str, dict, float]] = []
     if "rest" in poses:
         steps.append(("rest", arm_of(poses["rest"]), SPEED_DEG_S))
-    steps += [
+    return steps + [
         ("top", arm_of(grab["top"]), SPEED_DEG_S),  # gripper stays as it is until top
         ("open to front width", {GRIPPER: open_pct}, SPEED_DEG_S),
         ("front", arm_of(grab["front"]), SPEED_DEG_S),
@@ -39,21 +39,37 @@ def plan(grab: dict, poses: dict, put_back: bool = True) -> list[tuple[str, dict
         ("lift (slow)", arm_of(grab["lift"]), SLOW_DEG_S),
         ("top", arm_of(grab["top"]), SPEED_DEG_S),
     ]
+
+
+def put_back_steps(grab: dict, poses: dict) -> list[tuple[str, dict, float]]:
+    """From holding the jar: down to where it was picked, open, back out, up, rest."""
+    steps = [
+        ("back to top", arm_of(grab["top"]), SPEED_DEG_S),
+        ("lift", arm_of(grab["lift"]), SPEED_DEG_S),
+        ("down to grab (slow)", arm_of(grab["close"]), SLOW_DEG_S),
+        ("open", {GRIPPER: grab["grab"][GRIPPER]}, SLOW_DEG_S),
+        ("back out to front (slow)", arm_of(grab["front"]), SLOW_DEG_S),
+        ("up to top", arm_of(grab["top"]), SPEED_DEG_S),
+    ]
+    if "rest" in poses:
+        steps.append(("rest", arm_of(poses["rest"]), SPEED_DEG_S))
+    return steps
+
+
+def is_held(present: dict, grab: dict, margin: float = 4.0) -> bool:
+    """The jar blocks the jaws: the gripper stays well open of its close target (a miss closes all the way)."""
+    return present[GRIPPER] > grab["close"][GRIPPER] + margin
+
+
+def plan(grab: dict, poses: dict, put_back: bool = True) -> list[tuple[str, dict, float]]:
+    """[(label, target, speed)]: targets are arm joints and/or gripper; joints left out keep their goal."""
+    steps = pick_steps(grab, poses)
     if "hand_over" in poses:
         # keep the grab's wrist roll: rolling the wrist while side-gripping would tip the jar over
         steps.append(("hand_over", {**arm_of(poses["hand_over"]), "wrist_roll": grab["close"]["wrist_roll"]}, SPEED_DEG_S))
     steps.append(("CHECK", {}, 0.0))  # ask whether the jar is held
     if put_back:
-        steps += [
-            ("back to top", arm_of(grab["top"]), SPEED_DEG_S),
-            ("lift", arm_of(grab["lift"]), SPEED_DEG_S),
-            ("down to grab (slow)", arm_of(grab["close"]), SLOW_DEG_S),
-            ("open", {GRIPPER: grab_pct}, SLOW_DEG_S),
-            ("back out to front (slow)", arm_of(grab["front"]), SLOW_DEG_S),
-            ("up to top", arm_of(grab["top"]), SPEED_DEG_S),
-        ]
-        if "rest" in poses:
-            steps.append(("rest", arm_of(poses["rest"]), SPEED_DEG_S))
+        steps += put_back_steps(grab, poses)
     return steps
 
 

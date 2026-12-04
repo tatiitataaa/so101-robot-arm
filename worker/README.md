@@ -57,3 +57,19 @@ It replays the taught grab nearest to the jar, turned about the arm's base to fa
 nothing is blended). It says how far the jar is from that grab and whether it's nearer to or farther from the base —
 the reach isn't adjusted, so teach grabs ~5 cm apart wherever jars will stand. The base position comes from
 `python anyspot.py fit <app-export.json>` (fitted from the app's taught grabs) and is saved in `data/poses.json`.
+
+## 4. Take commands from the web app
+```bash
+cp .env.example .env          # then fill in APP_URL (the published app) and ARM_PASSCODE (same as the app's)
+python run.py                 # waits for commands from the app; Ctrl+C = put back / rest / motors off
+python run.py --console       # same, but you type: pick 9.6 2.8 salt | put_back | release
+```
+Commands: **pick** (jar x, y + name, from the app's camera) → the arm picks it and holds it up above its spot;
+**put_back** → back where it was, then rest; **release** → opens the gripper where it is (someone takes the jar);
+**stop** → halts before the next step. A pick reports held/missed from the gripper (the jar stops the jaws).
+
+App link — two POST endpoints on the app, header `x-arm-passcode: <ARM_PASSCODE>`:
+- `/api/arm/poll` body `{busy, holding}` → `{command: {id, action, jar_name, x, y} | null, stop}`
+  (records the heartbeat; claims the oldest queued command and marks it running)
+- `/api/arm/update` body `{id, status: running|done|failed, step, message, holding}` → `{stop}`
+  (`stop` is true while a STOP is pending; the worker then halts before its next step)
